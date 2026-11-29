@@ -1,0 +1,2 @@
+# Introduction
+I've noticed that there's growing trend of people learning and using Rust for various reasons. For quite some time, I wasn't able to properly explore the language and dedicate myself to studying it. Howerve, now i finally have the opportunity.
