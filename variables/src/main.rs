@@ -1,10 +1,10 @@
 fn main() {
-    let x=5;
+    let x = 5;
 
-    let x = x+1;
+    let x = x + 1;
 
     {
-        let x = x*2;
+        let x = x * 2;
         println!("O valor de x dentro do escopo interno é: {x}");
     }
 
